@@ -1,0 +1,20 @@
+import { Document } from 'mongoose';
+export declare class Category extends Document {
+    name: string;
+    slug: string;
+    description?: string;
+    color?: string;
+    icon?: string;
+    parentId?: string | null;
+    path?: string[];
+    usageCount: number;
+}
+export declare const CategorySchema: import("mongoose").Schema<Category, import("mongoose").Model<Category, any, any, any, Document<unknown, any, Category, any, {}> & Category & Required<{
+    _id: unknown;
+}> & {
+    __v: number;
+}, any>, {}, {}, {}, {}, import("mongoose").DefaultSchemaOptions, Category, Document<unknown, {}, import("mongoose").FlatRecord<Category>, {}, import("mongoose").ResolveSchemaOptions<import("mongoose").DefaultSchemaOptions>> & import("mongoose").FlatRecord<Category> & Required<{
+    _id: unknown;
+}> & {
+    __v: number;
+}>;
